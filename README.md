@@ -161,35 +161,6 @@ Stroke-Prediction-Application/
 ├── README.md
 └── .gitignore
 ```
-
-## How to Run Locally
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/aswathysudharsanan02/Stroke-Prediction-Application.git
-```
-
-### 2. Open the project folder
-
-```bash
-cd Stroke-Prediction-Application
-```
-
-### 3. Install the required packages
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the Streamlit application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your browser.
-
 ## Deployment
 
 The application is designed for deployment using **Streamlit Community Cloud**.
